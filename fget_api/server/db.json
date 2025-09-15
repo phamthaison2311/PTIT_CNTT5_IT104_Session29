@@ -1,0 +1,222 @@
+{
+  "product": [
+    {
+      "id": "1",
+      "product_name": "Laptop Dell XPS 13",
+      "image": "https://example.com/images/dell-xps13.jpg",
+      "price": 32000000,
+      "quantity": 10,
+      "created_at": "2025-09-01T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "product_name": "iPhone 15 Pro Max",
+      "image": "https://example.com/images/iphone15promax.jpg",
+      "price": 38000000,
+      "quantity": 5,
+      "created_at": "2025-09-05T14:30:00Z"
+    },
+    {
+      "id": "3",
+      "product_name": "Tai nghe AirPods Pro 2",
+      "image": "https://example.com/images/airpodspro2.jpg",
+      "price": 5500000,
+      "quantity": 20,
+      "created_at": "2025-09-10T09:15:00Z"
+    },
+    {
+      "id": "4",
+      "product_name": "Samsung Galaxy S24 Ultra",
+      "image": "https://example.com/images/galaxy-s24ultra.jpg",
+      "price": 34000000,
+      "quantity": 7,
+      "created_at": "2025-09-12T16:45:00Z"
+    },
+    {
+      "id": "5",
+      "product_name": "Apple Watch Series 10",
+      "image": "https://example.com/images/applewatch10.jpg",
+      "price": 12000000,
+      "quantity": 15,
+      "created_at": "2025-09-15T08:20:00Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "student_name": "Nguyễn Văn An",
+      "email": "an.nguyen@example.com",
+      "address": "123 Lê Lợi, Hà Nội",
+      "phone": "0912345678",
+      "status": true,
+      "created_at": "2025-09-01"
+    },
+    {
+      "id": "2",
+      "student_name": "Trần Thị Bình",
+      "email": "binh.tran@example.com",
+      "address": "45 Hai Bà Trưng, Đà Nẵng",
+      "phone": "0934567890",
+      "status": false,
+      "created_at": "2025-09-02"
+    },
+    {
+      "id": "3",
+      "student_name": "Lê Văn Cường",
+      "email": "cuong.le@example.com",
+      "address": "78 Nguyễn Huệ, TP.HCM",
+      "phone": "0987654321",
+      "status": true,
+      "created_at": "2025-09-05"
+    },
+    {
+      "id": "4",
+      "student_name": "Phạm Thị Dung",
+      "email": "dung.pham@example.com",
+      "address": "12 Pasteur, Huế",
+      "phone": "0901234567",
+      "status": true,
+      "created_at": "2025-09-08"
+    },
+    {
+      "id": "5",
+      "student_name": "Hoàng Văn Em",
+      "email": "em.hoang@example.com",
+      "address": "56 Trần Phú, Cần Thơ",
+      "phone": "0978123456",
+      "status": false,
+      "created_at": "2025-09-10"
+    },
+    {
+      "id": 1757963488522,
+      "student_name": {
+        "name": null
+      },
+      "email": {
+        "emailA": null
+      },
+      "address": {
+        "addressA": null
+      },
+      "phone": {
+        "phoneA": null
+      },
+      "status": true,
+      "created_at": "2025-09-15T19:11:28.522Z"
+    },
+    {
+      "id": 1757963488526,
+      "student_name": {
+        "name": null
+      },
+      "email": {
+        "emailA": null
+      },
+      "address": {
+        "addressA": null
+      },
+      "phone": {
+        "phoneA": null
+      },
+      "status": true,
+      "created_at": "2025-09-15T19:11:28.526Z"
+    },
+    {
+      "id": 1757963518538,
+      "student_name": {
+        "name": "Phạm Thái Sơn"
+      },
+      "email": {
+        "emailA": "son@gmail.com"
+      },
+      "address": {
+        "addressA": "Hà Nội"
+      },
+      "phone": {
+        "phoneA": "039387262"
+      },
+      "status": true,
+      "created_at": "2025-09-15T19:11:58.538Z"
+    },
+    {
+      "id": 1757963536306,
+      "student_name": {
+        "name": null
+      },
+      "email": {
+        "emailA": null
+      },
+      "address": {
+        "addressA": null
+      },
+      "phone": {
+        "phoneA": null
+      },
+      "status": true,
+      "created_at": "2025-09-15T19:12:16.306Z"
+    },
+    {
+      "id": 1757963564529,
+      "student_name": null,
+      "email": null,
+      "address": null,
+      "phone": null,
+      "status": true,
+      "created_at": "2025-09-15T19:12:44.529Z"
+    },
+    {
+      "id": 1757963564538,
+      "student_name": null,
+      "email": null,
+      "address": null,
+      "phone": null,
+      "status": true,
+      "created_at": "2025-09-15T19:12:44.538Z"
+    },
+    {
+      "id": 1757963587042,
+      "student_name": "Phạm Thái Sơn",
+      "email": "son@gmail.com",
+      "address": "Ninh Bình",
+      "phone": "03896269",
+      "status": true,
+      "created_at": "2025-09-15T19:13:07.042Z"
+    },
+    {
+      "id": 1757963744172,
+      "student_name": "Nguyễn Văn B",
+      "email": "nguyenvanb@example.com",
+      "address": "Hà Nội",
+      "phone": "0987654321",
+      "status": true,
+      "created_at": "2025-09-15T19:15:44.172Z"
+    },
+    {
+      "id": 1757963744174,
+      "student_name": "Nguyễn Văn B",
+      "email": "nguyenvanb@example.com",
+      "address": "Hà Nội",
+      "phone": "0987654321",
+      "status": true,
+      "created_at": "2025-09-15T19:15:44.174Z"
+    },
+    {
+      "id": 1757963746503,
+      "student_name": "Nguyễn Văn B",
+      "email": "nguyenvanb@example.com",
+      "address": "Hà Nội",
+      "phone": "0987654321",
+      "status": true,
+      "created_at": "2025-09-15T19:15:46.503Z"
+    },
+    {
+      "id": 1757963746504,
+      "student_name": "Nguyễn Văn B",
+      "email": "nguyenvanb@example.com",
+      "address": "Hà Nội",
+      "phone": "0987654321",
+      "status": true,
+      "created_at": "2025-09-15T19:15:46.504Z"
+    }
+  ]
+}
